@@ -1,0 +1,7 @@
+[Unit]
+Description=wlan1 (Powerwall link) watchdog
+After=NetworkManager.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/wlan1-watchdog.sh
